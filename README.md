@@ -31,7 +31,7 @@ ERI Labs · Eric Ren · Jersey City, New Jersey · github.com/ericrenone
 
 > **Superhelix.** A superhelix is a helix whose axis is itself a helix. Formally: if $\gamma_1(t) = (r_1\cos t, r_1\sin t, p_1 t)$ is a helix with radius $r_1$, pitch $p_1$, then the superhelix has $\gamma_2(t) = \gamma_1 + (r_2\cos t, r_2\sin t, 0)$ displaced transversally, yielding a helix of pitch $p_2$ wrapping around $\gamma_1$. The iteration is well-defined at every level.
 
-> **Wild knot.** A knot $K \subset \mathbb{R}^3$ is tame if it is ambient isotopic to a polygonal curve; otherwise it is wild. Wild knots exist in uncountably many ambient isotopy classes. Example: the Fox–Artin wild arc (1948), a wild arc with uncountably many knotted local crossings accumulated at one point. Another: the infinite connected sum $K = K_1 \# K_2 \# K_3 \# \cdots$ where $K_n$ are nontrivial knots with $\sum_n c(K_n) < \infty$ (crossing numbers summable); the result is wild at the limit point.
+> **Wild knot.** A knot $K \subset \mathbb{R}^3$ is tame if it is ambient isotopic to a polygonal curve; otherwise it is wild. Wild knots exist in uncountably many ambient isotopy classes. Example: the Fox–Artin wild arc (1948), a wild arc with uncountably many knotted local crossings accumulated at one point. Another: the infinite connected sum $K = K_1 \mathbin{\#} K_2 \mathbin{\#} K_3 \mathbin{\#} \cdots$ where $K_n$ are nontrivial knots with $\sum_n c(K_n) < \infty$ (crossing numbers summable); the result is wild at the limit point.
 >
 > — Fox, R.H. and Artin, E., *Some wild cells and spheres in three-dimensional space*, Annals of Mathematics 49, 979–990, 1948
 
@@ -238,7 +238,7 @@ Transcendence of $K_\infty$: the product $K_\infty^{-1} = \prod_{i\geq 0}\sqrt{1
 | Wild knot: accumulation at one point, non-PL | $K_\infty$: infinite product, transcendental |
 | Tame classification: Alexander polynomial (computable) | $K_n$ classification: explicit algebraic formula |
 | Wild knot: locally PL away from accumulation point | $K_\infty$: locally $K_n$ for any finite stage, wild only in limit |
-| Infinite connected sum: $K_1\# K_2\# K_3\#\cdots$ | $K_\infty = K_1 \cdot K_2/K_1 \cdot K_3/K_2 \cdots$ (telescoping) |
+| Infinite connected sum: $K_1 \mathbin{\#} K_2 \mathbin{\#} K_3 \mathbin{\#} \cdots$ | $K_\infty = K_1 \cdot K_2/K_1 \cdot K_3/K_2 \cdots$ (telescoping) |
 | Crossing number sum $\sum c(K_n) < \infty$ (convergent) | Stage angles $\sum \arctan(2^{-i}) = \pi/2$ (convergent) |
 
 The crossing-number condition for the wild knot (finite total crossing) corresponds to the convergence of the CORDIC angle sum $\sum \arctan(2^{-i}) = \pi/2$ (PIRAC Identity 1). The wild knot is wild precisely because the accumulated complexity converges to a finite total but the individual crossings are infinite in count — exactly as $K_\infty$ is transcendental precisely because the accumulated product converges to a finite value ($\approx 0.607$) via infinitely many algebraic factors.
